@@ -61,15 +61,15 @@ describe("checkEndpoint", () => {
 });
 
 describe("monitor endpoints", () => {
-  it("includes F2 as a strict ECAL probe", () => {
+  it("includes F2 as an expected-empty ECAL probe", () => {
     expect(endpoints).toEqual(
       expect.arrayContaining([
         expect.objectContaining({
           series: "f2",
           handler: "ecal",
+          allowEmpty: true,
         }),
       ]),
     );
-    expect(endpoints.find((endpoint) => endpoint.series === "f2")?.allowEmpty).toBeUndefined();
   });
 });
