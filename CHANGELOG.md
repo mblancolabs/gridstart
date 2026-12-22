@@ -1,5 +1,13 @@
 # Changelog
 
+## [0.12.2](https://github.com/mblancolabs/gridstart/compare/gridstart-v0.12.1...gridstart-v0.12.2) (2026-12-22)
+
+
+### Bug Fixes
+
+* **deps:** clear remaining Dependabot alerts without new overrides ([#351](https://github.com/mblancolabs/gridstart/issues/351)) ([a5d380f](https://github.com/mblancolabs/gridstart/commit/a5d380f172c6586633ab0cc8daa18c78b8ddac30))
+* **monitor:** allow empty F2 feed in production check ([#349](https://github.com/mblancolabs/gridstart/issues/349)) ([7c421f5](https://github.com/mblancolabs/gridstart/commit/7c421f536d28ee3663584a9ee4111ac93bc1d521))
+
 ## [0.12.1](https://github.com/mblancolabs/gridstart/compare/gridstart-v0.12.0...gridstart-v0.12.1) (2026-11-15)
 
 
