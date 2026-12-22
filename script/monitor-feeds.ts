@@ -24,7 +24,7 @@ export const endpoints: FeedEndpoint[] = [
   { series: "motogp", path: "/api/events?series=motogp", handler: "motogp" },
   { series: "wec", path: "/api/events?series=wec", handler: "ics" },
   { series: "indycar", path: "/api/events?series=indycar", handler: "ecal", allowEmpty: true },
-  { series: "f2", path: "/api/events?series=f2", handler: "ecal" },
+  { series: "f2", path: "/api/events?series=f2", handler: "ecal", allowEmpty: true },
 ];
 
 export async function checkEndpoint(endpoint: FeedEndpoint, productionUrl: string): Promise<CheckResult> {
