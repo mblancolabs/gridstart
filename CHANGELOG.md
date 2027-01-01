@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.12.3](https://github.com/mblancolabs/gridstart/compare/gridstart-v0.12.2...gridstart-v0.12.3) (2027-01-01)
+
+
+### Bug Fixes
+
+* **monitor:** allow empty responses for f1 and motogp feed checks ([#357](https://github.com/mblancolabs/gridstart/issues/357)) ([f40c7ad](https://github.com/mblancolabs/gridstart/commit/f40c7adc51bb63dfa27f32b25e48998d0fdc4081))
+
 ## [0.12.2](https://github.com/mblancolabs/gridstart/compare/gridstart-v0.12.1...gridstart-v0.12.2) (2026-12-22)
 
 
