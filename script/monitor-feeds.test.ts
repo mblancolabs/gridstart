@@ -61,6 +61,19 @@ describe("checkEndpoint", () => {
 });
 
 describe("monitor endpoints", () => {
+  it("includes F1 and MotoGP as expected-empty probes", () => {
+    for (const series of ["f1", "motogp"]) {
+      expect(endpoints).toEqual(
+        expect.arrayContaining([
+          expect.objectContaining({
+            series,
+            allowEmpty: true,
+          }),
+        ]),
+      );
+    }
+  });
+
   it("includes F2 as an expected-empty ECAL probe", () => {
     expect(endpoints).toEqual(
       expect.arrayContaining([
