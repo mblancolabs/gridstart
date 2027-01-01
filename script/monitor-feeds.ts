@@ -20,8 +20,8 @@ export interface CheckResult {
 }
 
 export const endpoints: FeedEndpoint[] = [
-  { series: "f1", path: "/api/events?series=f1", handler: "jolpica" },
-  { series: "motogp", path: "/api/events?series=motogp", handler: "motogp" },
+  { series: "f1", path: "/api/events?series=f1", handler: "jolpica", allowEmpty: true },
+  { series: "motogp", path: "/api/events?series=motogp", handler: "motogp", allowEmpty: true },
   { series: "wec", path: "/api/events?series=wec", handler: "ics" },
   { series: "indycar", path: "/api/events?series=indycar", handler: "ecal", allowEmpty: true },
   { series: "f2", path: "/api/events?series=f2", handler: "ecal", allowEmpty: true },
